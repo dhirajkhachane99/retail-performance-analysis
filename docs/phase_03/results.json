@@ -1,0 +1,963 @@
+{
+  "parameters": {
+    "baseline_start": "2016-01-01",
+    "baseline_end": "2016-12-01",
+    "current_start": "2017-01-01",
+    "current_end": "2017-12-01"
+  },
+  "scale": 10000,
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "queries": {
+    "overview": [
+      {
+        "orders": 5009,
+        "customers": 793,
+        "sales_scaled": 22972008603,
+        "profit_scaled": 2863970217,
+        "quantity": 37873
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2014-01-01",
+        "orders": 32,
+        "sales_scaled": 142368950,
+        "profit_scaled": 24501907,
+        "quantity": 284,
+        "within_observed_bounds": 0,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-02-01",
+        "orders": 28,
+        "sales_scaled": 45198920,
+        "profit_scaled": 8623084,
+        "quantity": 159,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-03-01",
+        "orders": 71,
+        "sales_scaled": 556910090,
+        "profit_scaled": 4987299,
+        "quantity": 585,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-04-01",
+        "orders": 66,
+        "sales_scaled": 282953450,
+        "profit_scaled": 34888352,
+        "quantity": 536,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-05-01",
+        "orders": 69,
+        "sales_scaled": 236482870,
+        "profit_scaled": 27387096,
+        "quantity": 466,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-06-01",
+        "orders": 66,
+        "sales_scaled": 345951276,
+        "profit_scaled": 49765244,
+        "quantity": 521,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-07-01",
+        "orders": 65,
+        "sales_scaled": 339463930,
+        "profit_scaled": -8414826,
+        "quantity": 550,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-08-01",
+        "orders": 72,
+        "sales_scaled": 279094685,
+        "profit_scaled": 53181050,
+        "quantity": 609,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-09-01",
+        "orders": 130,
+        "sales_scaled": 817773508,
+        "profit_scaled": 83280994,
+        "quantity": 1000,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-10-01",
+        "orders": 78,
+        "sales_scaled": 314533930,
+        "profit_scaled": 34482573,
+        "quantity": 573,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-11-01",
+        "orders": 151,
+        "sales_scaled": 786287167,
+        "profit_scaled": 92921269,
+        "quantity": 1219,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2014-12-01",
+        "orders": 141,
+        "sales_scaled": 695456205,
+        "profit_scaled": 89835699,
+        "quantity": 1079,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": null,
+        "prior_year_within_bounds": null
+      },
+      {
+        "month": "2015-01-01",
+        "orders": 29,
+        "sales_scaled": 181740756,
+        "profit_scaled": -32810070,
+        "quantity": 236,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 142368950,
+        "prior_year_within_bounds": 0
+      },
+      {
+        "month": "2015-02-01",
+        "orders": 36,
+        "sales_scaled": 119514110,
+        "profit_scaled": 28138508,
+        "quantity": 239,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 45198920,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-03-01",
+        "orders": 79,
+        "sales_scaled": 387262520,
+        "profit_scaled": 97320978,
+        "quantity": 515,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 556910090,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-04-01",
+        "orders": 72,
+        "sales_scaled": 341952085,
+        "profit_scaled": 41874962,
+        "quantity": 543,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 282953450,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-05-01",
+        "orders": 74,
+        "sales_scaled": 301316865,
+        "profit_scaled": 46678690,
+        "quantity": 575,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 236482870,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-06-01",
+        "orders": 68,
+        "sales_scaled": 247972920,
+        "profit_scaled": 33355572,
+        "quantity": 486,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 345951276,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-07-01",
+        "orders": 66,
+        "sales_scaled": 287653250,
+        "profit_scaled": 32886483,
+        "quantity": 557,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 339463930,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-08-01",
+        "orders": 68,
+        "sales_scaled": 368983322,
+        "profit_scaled": 53558084,
+        "quantity": 598,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 279094685,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-09-01",
+        "orders": 140,
+        "sales_scaled": 645959180,
+        "profit_scaled": 82091627,
+        "quantity": 1086,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 817773508,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-10-01",
+        "orders": 87,
+        "sales_scaled": 314049235,
+        "profit_scaled": 28173660,
+        "quantity": 631,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 314533930,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-11-01",
+        "orders": 158,
+        "sales_scaled": 759725635,
+        "profit_scaled": 124747884,
+        "quantity": 1310,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 786287167,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2015-12-01",
+        "orders": 161,
+        "sales_scaled": 749195212,
+        "profit_scaled": 80169659,
+        "quantity": 1203,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 695456205,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-01-01",
+        "orders": 48,
+        "sales_scaled": 185424910,
+        "profit_scaled": 28248233,
+        "quantity": 358,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 181740756,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-02-01",
+        "orders": 45,
+        "sales_scaled": 229788150,
+        "profit_scaled": 50045795,
+        "quantity": 306,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 119514110,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-03-01",
+        "orders": 86,
+        "sales_scaled": 517158750,
+        "profit_scaled": 36119680,
+        "quantity": 579,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 387262520,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-04-01",
+        "orders": 89,
+        "sales_scaled": 387500390,
+        "profit_scaled": 29778149,
+        "quantity": 635,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 341952085,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-05-01",
+        "orders": 108,
+        "sales_scaled": 569877280,
+        "profit_scaled": 86621464,
+        "quantity": 863,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 301316865,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-06-01",
+        "orders": 97,
+        "sales_scaled": 403445340,
+        "profit_scaled": 47503781,
+        "quantity": 742,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 247972920,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-07-01",
+        "orders": 96,
+        "sales_scaled": 392619630,
+        "profit_scaled": 44328779,
+        "quantity": 758,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 287653250,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-08-01",
+        "orders": 90,
+        "sales_scaled": 311153743,
+        "profit_scaled": 20620693,
+        "quantity": 693,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 368983322,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-09-01",
+        "orders": 192,
+        "sales_scaled": 734100249,
+        "profit_scaled": 93286576,
+        "quantity": 1316,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 645959180,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-10-01",
+        "orders": 105,
+        "sales_scaled": 596877450,
+        "profit_scaled": 162431425,
+        "quantity": 767,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 314049235,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-11-01",
+        "orders": 183,
+        "sales_scaled": 794119658,
+        "profit_scaled": 40114075,
+        "quantity": 1406,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 759725635,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2016-12-01",
+        "orders": 176,
+        "sales_scaled": 969990430,
+        "profit_scaled": 178853093,
+        "quantity": 1414,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 749195212,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-01-01",
+        "orders": 69,
+        "sales_scaled": 439713740,
+        "profit_scaled": 71404391,
+        "quantity": 597,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 185424910,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-02-01",
+        "orders": 53,
+        "sales_scaled": 203011334,
+        "profit_scaled": 16138720,
+        "quantity": 363,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 229788150,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-03-01",
+        "orders": 118,
+        "sales_scaled": 588723528,
+        "profit_scaled": 147518915,
+        "quantity": 885,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 517158750,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-04-01",
+        "orders": 116,
+        "sales_scaled": 365215361,
+        "profit_scaled": 9332900,
+        "quantity": 733,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 387500390,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-05-01",
+        "orders": 118,
+        "sales_scaled": 442611102,
+        "profit_scaled": 63425828,
+        "quantity": 887,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 569877280,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-06-01",
+        "orders": 133,
+        "sales_scaled": 529817257,
+        "profit_scaled": 82233357,
+        "quantity": 931,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 403445340,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-07-01",
+        "orders": 111,
+        "sales_scaled": 452644160,
+        "profit_scaled": 69526212,
+        "quantity": 840,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 392619630,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-08-01",
+        "orders": 111,
+        "sales_scaled": 631208880,
+        "profit_scaled": 90409557,
+        "quantity": 884,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 311153743,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-09-01",
+        "orders": 226,
+        "sales_scaled": 878666520,
+        "profit_scaled": 109915556,
+        "quantity": 1660,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 734100249,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-10-01",
+        "orders": 147,
+        "sales_scaled": 777769232,
+        "profit_scaled": 92752755,
+        "quantity": 1133,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 596877450,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-11-01",
+        "orders": 261,
+        "sales_scaled": 1184478250,
+        "profit_scaled": 96901037,
+        "quantity": 1840,
+        "within_observed_bounds": 1,
+        "prior_year_sales_scaled": 794119658,
+        "prior_year_within_bounds": 1
+      },
+      {
+        "month": "2017-12-01",
+        "orders": 224,
+        "sales_scaled": 838293188,
+        "profit_scaled": 84833468,
+        "quantity": 1723,
+        "within_observed_bounds": 0,
+        "prior_year_sales_scaled": 969990430,
+        "prior_year_within_bounds": 1
+      }
+    ],
+    "annual_recorded": [
+      {
+        "year": "2014",
+        "orders": 969,
+        "sales_scaled": 4842474981,
+        "profit_scaled": 495439741
+      },
+      {
+        "year": "2015",
+        "orders": 1038,
+        "sales_scaled": 4705325090,
+        "profit_scaled": 616186037
+      },
+      {
+        "year": "2016",
+        "orders": 1315,
+        "sales_scaled": 6092055980,
+        "profit_scaled": 817951743
+      },
+      {
+        "year": "2017",
+        "orders": 1687,
+        "sales_scaled": 7332152552,
+        "profit_scaled": 934392696
+      }
+    ],
+    "comparable_periods": [
+      {
+        "period": "baseline",
+        "orders": 1139,
+        "customers": 600,
+        "sales_scaled": 5122065550,
+        "profit_scaled": 639098650,
+        "quantity": 8423,
+        "top_five_order_sales_scaled": 509418120
+      },
+      {
+        "period": "current",
+        "orders": 1463,
+        "customers": 660,
+        "sales_scaled": 6493859364,
+        "profit_scaled": 849559228,
+        "quantity": 10753,
+        "top_five_order_sales_scaled": 537962460
+      }
+    ],
+    "dimension_totals": [
+      {
+        "dimension": "category",
+        "member": "Technology",
+        "orders": 1544,
+        "sales_scaled": 8361540330,
+        "profit_scaled": 1454549481,
+        "quantity": 6939
+      },
+      {
+        "dimension": "category",
+        "member": "Furniture",
+        "orders": 1764,
+        "sales_scaled": 7419997953,
+        "profit_scaled": 184512728,
+        "quantity": 8028
+      },
+      {
+        "dimension": "category",
+        "member": "Office Supplies",
+        "orders": 3742,
+        "sales_scaled": 7190470320,
+        "profit_scaled": 1224908008,
+        "quantity": 22906
+      },
+      {
+        "dimension": "region",
+        "member": "West",
+        "orders": 1611,
+        "sales_scaled": 7254578245,
+        "profit_scaled": 1084184489,
+        "quantity": 12266
+      },
+      {
+        "dimension": "region",
+        "member": "East",
+        "orders": 1401,
+        "sales_scaled": 6787812400,
+        "profit_scaled": 915227800,
+        "quantity": 10618
+      },
+      {
+        "dimension": "region",
+        "member": "Central",
+        "orders": 1175,
+        "sales_scaled": 5012398908,
+        "profit_scaled": 397063625,
+        "quantity": 8780
+      },
+      {
+        "dimension": "region",
+        "member": "South",
+        "orders": 822,
+        "sales_scaled": 3917219050,
+        "profit_scaled": 467494303,
+        "quantity": 6209
+      },
+      {
+        "dimension": "segment",
+        "member": "Consumer",
+        "orders": 2586,
+        "sales_scaled": 11614013450,
+        "profit_scaled": 1341192092,
+        "quantity": 19521
+      },
+      {
+        "dimension": "segment",
+        "member": "Corporate",
+        "orders": 1514,
+        "sales_scaled": 7061463668,
+        "profit_scaled": 919791340,
+        "quantity": 11608
+      },
+      {
+        "dimension": "segment",
+        "member": "Home Office",
+        "orders": 909,
+        "sales_scaled": 4296531485,
+        "profit_scaled": 602986785,
+        "quantity": 6744
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Phones",
+        "orders": 814,
+        "sales_scaled": 3300070540,
+        "profit_scaled": 445157306,
+        "quantity": 3289
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Chairs",
+        "orders": 576,
+        "sales_scaled": 3284491030,
+        "profit_scaled": 265901663,
+        "quantity": 2356
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Storage",
+        "orders": 777,
+        "sales_scaled": 2238436080,
+        "profit_scaled": 212788264,
+        "quantity": 3158
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Tables",
+        "orders": 307,
+        "sales_scaled": 2069655320,
+        "profit_scaled": -177254811,
+        "quantity": 1241
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Binders",
+        "orders": 1316,
+        "sales_scaled": 2034127330,
+        "profit_scaled": 302217633,
+        "quantity": 5974
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Machines",
+        "orders": 112,
+        "sales_scaled": 1892386310,
+        "profit_scaled": 33847569,
+        "quantity": 440
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Accessories",
+        "orders": 718,
+        "sales_scaled": 1673803180,
+        "profit_scaled": 419366357,
+        "quantity": 2976
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Copiers",
+        "orders": 68,
+        "sales_scaled": 1495280300,
+        "profit_scaled": 556178249,
+        "quantity": 234
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Bookcases",
+        "orders": 224,
+        "sales_scaled": 1148799963,
+        "profit_scaled": -34725560,
+        "quantity": 868
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Appliances",
+        "orders": 451,
+        "sales_scaled": 1075321610,
+        "profit_scaled": 181380054,
+        "quantity": 1729
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Furnishings",
+        "orders": 877,
+        "sales_scaled": 917051640,
+        "profit_scaled": 130591436,
+        "quantity": 3563
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Paper",
+        "orders": 1191,
+        "sales_scaled": 784792060,
+        "profit_scaled": 340535693,
+        "quantity": 5178
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Supplies",
+        "orders": 187,
+        "sales_scaled": 466735380,
+        "profit_scaled": -11890995,
+        "quantity": 647
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Art",
+        "orders": 731,
+        "sales_scaled": 271187920,
+        "profit_scaled": 65277870,
+        "quantity": 3000
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Envelopes",
+        "orders": 249,
+        "sales_scaled": 164764020,
+        "profit_scaled": 69641767,
+        "quantity": 906
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Labels",
+        "orders": 346,
+        "sales_scaled": 124863120,
+        "profit_scaled": 55462540,
+        "quantity": 1400
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Fasteners",
+        "orders": 215,
+        "sales_scaled": 30242800,
+        "profit_scaled": 9495182,
+        "quantity": 914
+      }
+    ],
+    "dimension_growth": [
+      {
+        "dimension": "category",
+        "member": "Office Supplies",
+        "baseline_sales_scaled": 1459424160,
+        "current_sales_scaled": 2156602330,
+        "sales_change_scaled": 697178170
+      },
+      {
+        "dimension": "category",
+        "member": "Technology",
+        "baseline_sales_scaled": 2040414180,
+        "current_sales_scaled": 2497459010,
+        "sales_change_scaled": 457044830
+      },
+      {
+        "dimension": "category",
+        "member": "Furniture",
+        "baseline_sales_scaled": 1622227210,
+        "current_sales_scaled": 1839798024,
+        "sales_change_scaled": 217570814
+      },
+      {
+        "dimension": "region",
+        "member": "West",
+        "baseline_sales_scaled": 1543586765,
+        "current_sales_scaled": 2204762705,
+        "sales_change_scaled": 661175940
+      },
+      {
+        "dimension": "region",
+        "member": "East",
+        "baseline_sales_scaled": 1530406220,
+        "current_sales_scaled": 1929984880,
+        "sales_change_scaled": 399578660
+      },
+      {
+        "dimension": "region",
+        "member": "South",
+        "baseline_sales_scaled": 827132015,
+        "current_sales_scaled": 1076961205,
+        "sales_change_scaled": 249829190
+      },
+      {
+        "dimension": "region",
+        "member": "Central",
+        "baseline_sales_scaled": 1220940550,
+        "current_sales_scaled": 1282150574,
+        "sales_change_scaled": 61210024
+      },
+      {
+        "dimension": "segment",
+        "member": "Home Office",
+        "baseline_sales_scaled": 931021090,
+        "current_sales_scaled": 1463902999,
+        "sales_change_scaled": 532881909
+      },
+      {
+        "dimension": "segment",
+        "member": "Corporate",
+        "baseline_sales_scaled": 1715355358,
+        "current_sales_scaled": 2213233924,
+        "sales_change_scaled": 497878566
+      },
+      {
+        "dimension": "segment",
+        "member": "Consumer",
+        "baseline_sales_scaled": 2475689102,
+        "current_sales_scaled": 2816722441,
+        "sales_change_scaled": 341033339
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Binders",
+        "baseline_sales_scaled": 324580780,
+        "current_sales_scaled": 672519430,
+        "sales_change_scaled": 347938650
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Phones",
+        "baseline_sales_scaled": 651532120,
+        "current_sales_scaled": 962734600,
+        "sales_change_scaled": 311202480
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Accessories",
+        "baseline_sales_scaled": 361433840,
+        "current_sales_scaled": 549572360,
+        "sales_change_scaled": 188138520
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Appliances",
+        "baseline_sales_scaled": 212982640,
+        "current_sales_scaled": 364101040,
+        "sales_change_scaled": 151118400
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Chairs",
+        "baseline_sales_scaled": 689680130,
+        "current_sales_scaled": 805878950,
+        "sales_change_scaled": 116198820
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Storage",
+        "baseline_sales_scaled": 481980820,
+        "current_sales_scaled": 594765400,
+        "sales_change_scaled": 112784580
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Copiers",
+        "baseline_sales_scaled": 471194660,
+        "current_sales_scaled": 562195000,
+        "sales_change_scaled": 91000340
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Tables",
+        "baseline_sales_scaled": 462703415,
+        "current_sales_scaled": 521682995,
+        "sales_change_scaled": 58979580
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Paper",
+        "baseline_sales_scaled": 183350840,
+        "current_sales_scaled": 238040080,
+        "sales_change_scaled": 54689240
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Furnishings",
+        "baseline_sales_scaled": 223256020,
+        "current_sales_scaled": 248534260,
+        "sales_change_scaled": 25278240
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Art",
+        "baseline_sales_scaled": 55646260,
+        "current_sales_scaled": 80007900,
+        "sales_change_scaled": 24361640
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Bookcases",
+        "baseline_sales_scaled": 246587645,
+        "current_sales_scaled": 263701819,
+        "sales_change_scaled": 17114174
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Labels",
+        "baseline_sales_scaled": 25874480,
+        "current_sales_scaled": 35825000,
+        "sales_change_scaled": 9950520
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Supplies",
+        "baseline_sales_scaled": 125670560,
+        "current_sales_scaled": 134830720,
+        "sales_change_scaled": 9160160
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Fasteners",
+        "baseline_sales_scaled": 8638200,
+        "current_sales_scaled": 6875620,
+        "sales_change_scaled": -1762580
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Envelopes",
+        "baseline_sales_scaled": 40699580,
+        "current_sales_scaled": 29637140,
+        "sales_change_scaled": -11062440
+      },
+      {
+        "dimension": "sub_category",
+        "member": "Machines",
+        "baseline_sales_scaled": 556253560,
+        "current_sales_scaled": 422957050,
+        "sales_change_scaled": -133296510
+      }
+    ]
+  },
+  "decomposition": {
+    "order_volume_contribution": "144758.5487305452553084363074",
+    "aov_contribution": "-7579.16733054525530843630745",
+    "sales_change": "137179.3814"
+  }
+}

@@ -1,0 +1,1574 @@
+{
+  "all_passed": true,
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "checks": [
+    {
+      "check": "database source hash matches CSV",
+      "passed": true,
+      "actual": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+      "expected": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97"
+    },
+    {
+      "check": "48 consecutive recorded months",
+      "passed": true,
+      "actual": [
+        "2014-01-01",
+        "2014-02-01",
+        "2014-03-01",
+        "2014-04-01",
+        "2014-05-01",
+        "2014-06-01",
+        "2014-07-01",
+        "2014-08-01",
+        "2014-09-01",
+        "2014-10-01",
+        "2014-11-01",
+        "2014-12-01",
+        "2015-01-01",
+        "2015-02-01",
+        "2015-03-01",
+        "2015-04-01",
+        "2015-05-01",
+        "2015-06-01",
+        "2015-07-01",
+        "2015-08-01",
+        "2015-09-01",
+        "2015-10-01",
+        "2015-11-01",
+        "2015-12-01",
+        "2016-01-01",
+        "2016-02-01",
+        "2016-03-01",
+        "2016-04-01",
+        "2016-05-01",
+        "2016-06-01",
+        "2016-07-01",
+        "2016-08-01",
+        "2016-09-01",
+        "2016-10-01",
+        "2016-11-01",
+        "2016-12-01",
+        "2017-01-01",
+        "2017-02-01",
+        "2017-03-01",
+        "2017-04-01",
+        "2017-05-01",
+        "2017-06-01",
+        "2017-07-01",
+        "2017-08-01",
+        "2017-09-01",
+        "2017-10-01",
+        "2017-11-01",
+        "2017-12-01"
+      ],
+      "expected": [
+        "2014-01-01",
+        "2014-02-01",
+        "2014-03-01",
+        "2014-04-01",
+        "2014-05-01",
+        "2014-06-01",
+        "2014-07-01",
+        "2014-08-01",
+        "2014-09-01",
+        "2014-10-01",
+        "2014-11-01",
+        "2014-12-01",
+        "2015-01-01",
+        "2015-02-01",
+        "2015-03-01",
+        "2015-04-01",
+        "2015-05-01",
+        "2015-06-01",
+        "2015-07-01",
+        "2015-08-01",
+        "2015-09-01",
+        "2015-10-01",
+        "2015-11-01",
+        "2015-12-01",
+        "2016-01-01",
+        "2016-02-01",
+        "2016-03-01",
+        "2016-04-01",
+        "2016-05-01",
+        "2016-06-01",
+        "2016-07-01",
+        "2016-08-01",
+        "2016-09-01",
+        "2016-10-01",
+        "2016-11-01",
+        "2016-12-01",
+        "2017-01-01",
+        "2017-02-01",
+        "2017-03-01",
+        "2017-04-01",
+        "2017-05-01",
+        "2017-06-01",
+        "2017-07-01",
+        "2017-08-01",
+        "2017-09-01",
+        "2017-10-01",
+        "2017-11-01",
+        "2017-12-01"
+      ]
+    },
+    {
+      "check": "overview sales against source",
+      "passed": true,
+      "actual": 22972008603,
+      "expected": 22972008603
+    },
+    {
+      "check": "overview profit against source",
+      "passed": true,
+      "actual": 2863970217,
+      "expected": 2863970217
+    },
+    {
+      "check": "2014-01-01 sales",
+      "passed": true,
+      "actual": 142368950,
+      "expected": 142368950
+    },
+    {
+      "check": "2014-01-01 orders",
+      "passed": true,
+      "actual": 32,
+      "expected": 32
+    },
+    {
+      "check": "2014-01-01 bounds flag",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "2014-02-01 sales",
+      "passed": true,
+      "actual": 45198920,
+      "expected": 45198920
+    },
+    {
+      "check": "2014-02-01 orders",
+      "passed": true,
+      "actual": 28,
+      "expected": 28
+    },
+    {
+      "check": "2014-02-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-03-01 sales",
+      "passed": true,
+      "actual": 556910090,
+      "expected": 556910090
+    },
+    {
+      "check": "2014-03-01 orders",
+      "passed": true,
+      "actual": 71,
+      "expected": 71
+    },
+    {
+      "check": "2014-03-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-04-01 sales",
+      "passed": true,
+      "actual": 282953450,
+      "expected": 282953450
+    },
+    {
+      "check": "2014-04-01 orders",
+      "passed": true,
+      "actual": 66,
+      "expected": 66
+    },
+    {
+      "check": "2014-04-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-05-01 sales",
+      "passed": true,
+      "actual": 236482870,
+      "expected": 236482870
+    },
+    {
+      "check": "2014-05-01 orders",
+      "passed": true,
+      "actual": 69,
+      "expected": 69
+    },
+    {
+      "check": "2014-05-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-06-01 sales",
+      "passed": true,
+      "actual": 345951276,
+      "expected": 345951276
+    },
+    {
+      "check": "2014-06-01 orders",
+      "passed": true,
+      "actual": 66,
+      "expected": 66
+    },
+    {
+      "check": "2014-06-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-07-01 sales",
+      "passed": true,
+      "actual": 339463930,
+      "expected": 339463930
+    },
+    {
+      "check": "2014-07-01 orders",
+      "passed": true,
+      "actual": 65,
+      "expected": 65
+    },
+    {
+      "check": "2014-07-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-08-01 sales",
+      "passed": true,
+      "actual": 279094685,
+      "expected": 279094685
+    },
+    {
+      "check": "2014-08-01 orders",
+      "passed": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "check": "2014-08-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-09-01 sales",
+      "passed": true,
+      "actual": 817773508,
+      "expected": 817773508
+    },
+    {
+      "check": "2014-09-01 orders",
+      "passed": true,
+      "actual": 130,
+      "expected": 130
+    },
+    {
+      "check": "2014-09-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-10-01 sales",
+      "passed": true,
+      "actual": 314533930,
+      "expected": 314533930
+    },
+    {
+      "check": "2014-10-01 orders",
+      "passed": true,
+      "actual": 78,
+      "expected": 78
+    },
+    {
+      "check": "2014-10-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-11-01 sales",
+      "passed": true,
+      "actual": 786287167,
+      "expected": 786287167
+    },
+    {
+      "check": "2014-11-01 orders",
+      "passed": true,
+      "actual": 151,
+      "expected": 151
+    },
+    {
+      "check": "2014-11-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2014-12-01 sales",
+      "passed": true,
+      "actual": 695456205,
+      "expected": 695456205
+    },
+    {
+      "check": "2014-12-01 orders",
+      "passed": true,
+      "actual": 141,
+      "expected": 141
+    },
+    {
+      "check": "2014-12-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-01-01 sales",
+      "passed": true,
+      "actual": 181740756,
+      "expected": 181740756
+    },
+    {
+      "check": "2015-01-01 orders",
+      "passed": true,
+      "actual": 29,
+      "expected": 29
+    },
+    {
+      "check": "2015-01-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-02-01 sales",
+      "passed": true,
+      "actual": 119514110,
+      "expected": 119514110
+    },
+    {
+      "check": "2015-02-01 orders",
+      "passed": true,
+      "actual": 36,
+      "expected": 36
+    },
+    {
+      "check": "2015-02-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-03-01 sales",
+      "passed": true,
+      "actual": 387262520,
+      "expected": 387262520
+    },
+    {
+      "check": "2015-03-01 orders",
+      "passed": true,
+      "actual": 79,
+      "expected": 79
+    },
+    {
+      "check": "2015-03-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-04-01 sales",
+      "passed": true,
+      "actual": 341952085,
+      "expected": 341952085
+    },
+    {
+      "check": "2015-04-01 orders",
+      "passed": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "check": "2015-04-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-05-01 sales",
+      "passed": true,
+      "actual": 301316865,
+      "expected": 301316865
+    },
+    {
+      "check": "2015-05-01 orders",
+      "passed": true,
+      "actual": 74,
+      "expected": 74
+    },
+    {
+      "check": "2015-05-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-06-01 sales",
+      "passed": true,
+      "actual": 247972920,
+      "expected": 247972920
+    },
+    {
+      "check": "2015-06-01 orders",
+      "passed": true,
+      "actual": 68,
+      "expected": 68
+    },
+    {
+      "check": "2015-06-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-07-01 sales",
+      "passed": true,
+      "actual": 287653250,
+      "expected": 287653250
+    },
+    {
+      "check": "2015-07-01 orders",
+      "passed": true,
+      "actual": 66,
+      "expected": 66
+    },
+    {
+      "check": "2015-07-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-08-01 sales",
+      "passed": true,
+      "actual": 368983322,
+      "expected": 368983322
+    },
+    {
+      "check": "2015-08-01 orders",
+      "passed": true,
+      "actual": 68,
+      "expected": 68
+    },
+    {
+      "check": "2015-08-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-09-01 sales",
+      "passed": true,
+      "actual": 645959180,
+      "expected": 645959180
+    },
+    {
+      "check": "2015-09-01 orders",
+      "passed": true,
+      "actual": 140,
+      "expected": 140
+    },
+    {
+      "check": "2015-09-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-10-01 sales",
+      "passed": true,
+      "actual": 314049235,
+      "expected": 314049235
+    },
+    {
+      "check": "2015-10-01 orders",
+      "passed": true,
+      "actual": 87,
+      "expected": 87
+    },
+    {
+      "check": "2015-10-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-11-01 sales",
+      "passed": true,
+      "actual": 759725635,
+      "expected": 759725635
+    },
+    {
+      "check": "2015-11-01 orders",
+      "passed": true,
+      "actual": 158,
+      "expected": 158
+    },
+    {
+      "check": "2015-11-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2015-12-01 sales",
+      "passed": true,
+      "actual": 749195212,
+      "expected": 749195212
+    },
+    {
+      "check": "2015-12-01 orders",
+      "passed": true,
+      "actual": 161,
+      "expected": 161
+    },
+    {
+      "check": "2015-12-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-01-01 sales",
+      "passed": true,
+      "actual": 185424910,
+      "expected": 185424910
+    },
+    {
+      "check": "2016-01-01 orders",
+      "passed": true,
+      "actual": 48,
+      "expected": 48
+    },
+    {
+      "check": "2016-01-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-02-01 sales",
+      "passed": true,
+      "actual": 229788150,
+      "expected": 229788150
+    },
+    {
+      "check": "2016-02-01 orders",
+      "passed": true,
+      "actual": 45,
+      "expected": 45
+    },
+    {
+      "check": "2016-02-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-03-01 sales",
+      "passed": true,
+      "actual": 517158750,
+      "expected": 517158750
+    },
+    {
+      "check": "2016-03-01 orders",
+      "passed": true,
+      "actual": 86,
+      "expected": 86
+    },
+    {
+      "check": "2016-03-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-04-01 sales",
+      "passed": true,
+      "actual": 387500390,
+      "expected": 387500390
+    },
+    {
+      "check": "2016-04-01 orders",
+      "passed": true,
+      "actual": 89,
+      "expected": 89
+    },
+    {
+      "check": "2016-04-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-05-01 sales",
+      "passed": true,
+      "actual": 569877280,
+      "expected": 569877280
+    },
+    {
+      "check": "2016-05-01 orders",
+      "passed": true,
+      "actual": 108,
+      "expected": 108
+    },
+    {
+      "check": "2016-05-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-06-01 sales",
+      "passed": true,
+      "actual": 403445340,
+      "expected": 403445340
+    },
+    {
+      "check": "2016-06-01 orders",
+      "passed": true,
+      "actual": 97,
+      "expected": 97
+    },
+    {
+      "check": "2016-06-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-07-01 sales",
+      "passed": true,
+      "actual": 392619630,
+      "expected": 392619630
+    },
+    {
+      "check": "2016-07-01 orders",
+      "passed": true,
+      "actual": 96,
+      "expected": 96
+    },
+    {
+      "check": "2016-07-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-08-01 sales",
+      "passed": true,
+      "actual": 311153743,
+      "expected": 311153743
+    },
+    {
+      "check": "2016-08-01 orders",
+      "passed": true,
+      "actual": 90,
+      "expected": 90
+    },
+    {
+      "check": "2016-08-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-09-01 sales",
+      "passed": true,
+      "actual": 734100249,
+      "expected": 734100249
+    },
+    {
+      "check": "2016-09-01 orders",
+      "passed": true,
+      "actual": 192,
+      "expected": 192
+    },
+    {
+      "check": "2016-09-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-10-01 sales",
+      "passed": true,
+      "actual": 596877450,
+      "expected": 596877450
+    },
+    {
+      "check": "2016-10-01 orders",
+      "passed": true,
+      "actual": 105,
+      "expected": 105
+    },
+    {
+      "check": "2016-10-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-11-01 sales",
+      "passed": true,
+      "actual": 794119658,
+      "expected": 794119658
+    },
+    {
+      "check": "2016-11-01 orders",
+      "passed": true,
+      "actual": 183,
+      "expected": 183
+    },
+    {
+      "check": "2016-11-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2016-12-01 sales",
+      "passed": true,
+      "actual": 969990430,
+      "expected": 969990430
+    },
+    {
+      "check": "2016-12-01 orders",
+      "passed": true,
+      "actual": 176,
+      "expected": 176
+    },
+    {
+      "check": "2016-12-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-01-01 sales",
+      "passed": true,
+      "actual": 439713740,
+      "expected": 439713740
+    },
+    {
+      "check": "2017-01-01 orders",
+      "passed": true,
+      "actual": 69,
+      "expected": 69
+    },
+    {
+      "check": "2017-01-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-02-01 sales",
+      "passed": true,
+      "actual": 203011334,
+      "expected": 203011334
+    },
+    {
+      "check": "2017-02-01 orders",
+      "passed": true,
+      "actual": 53,
+      "expected": 53
+    },
+    {
+      "check": "2017-02-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-03-01 sales",
+      "passed": true,
+      "actual": 588723528,
+      "expected": 588723528
+    },
+    {
+      "check": "2017-03-01 orders",
+      "passed": true,
+      "actual": 118,
+      "expected": 118
+    },
+    {
+      "check": "2017-03-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-04-01 sales",
+      "passed": true,
+      "actual": 365215361,
+      "expected": 365215361
+    },
+    {
+      "check": "2017-04-01 orders",
+      "passed": true,
+      "actual": 116,
+      "expected": 116
+    },
+    {
+      "check": "2017-04-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-05-01 sales",
+      "passed": true,
+      "actual": 442611102,
+      "expected": 442611102
+    },
+    {
+      "check": "2017-05-01 orders",
+      "passed": true,
+      "actual": 118,
+      "expected": 118
+    },
+    {
+      "check": "2017-05-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-06-01 sales",
+      "passed": true,
+      "actual": 529817257,
+      "expected": 529817257
+    },
+    {
+      "check": "2017-06-01 orders",
+      "passed": true,
+      "actual": 133,
+      "expected": 133
+    },
+    {
+      "check": "2017-06-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-07-01 sales",
+      "passed": true,
+      "actual": 452644160,
+      "expected": 452644160
+    },
+    {
+      "check": "2017-07-01 orders",
+      "passed": true,
+      "actual": 111,
+      "expected": 111
+    },
+    {
+      "check": "2017-07-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-08-01 sales",
+      "passed": true,
+      "actual": 631208880,
+      "expected": 631208880
+    },
+    {
+      "check": "2017-08-01 orders",
+      "passed": true,
+      "actual": 111,
+      "expected": 111
+    },
+    {
+      "check": "2017-08-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-09-01 sales",
+      "passed": true,
+      "actual": 878666520,
+      "expected": 878666520
+    },
+    {
+      "check": "2017-09-01 orders",
+      "passed": true,
+      "actual": 226,
+      "expected": 226
+    },
+    {
+      "check": "2017-09-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-10-01 sales",
+      "passed": true,
+      "actual": 777769232,
+      "expected": 777769232
+    },
+    {
+      "check": "2017-10-01 orders",
+      "passed": true,
+      "actual": 147,
+      "expected": 147
+    },
+    {
+      "check": "2017-10-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-11-01 sales",
+      "passed": true,
+      "actual": 1184478250,
+      "expected": 1184478250
+    },
+    {
+      "check": "2017-11-01 orders",
+      "passed": true,
+      "actual": 261,
+      "expected": 261
+    },
+    {
+      "check": "2017-11-01 bounds flag",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "check": "2017-12-01 sales",
+      "passed": true,
+      "actual": 838293188,
+      "expected": 838293188
+    },
+    {
+      "check": "2017-12-01 orders",
+      "passed": true,
+      "actual": 224,
+      "expected": 224
+    },
+    {
+      "check": "2017-12-01 bounds flag",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "category/Technology all-history sales",
+      "passed": true,
+      "actual": 8361540330,
+      "expected": 8361540330
+    },
+    {
+      "check": "category/Furniture all-history sales",
+      "passed": true,
+      "actual": 7419997953,
+      "expected": 7419997953
+    },
+    {
+      "check": "category/Office Supplies all-history sales",
+      "passed": true,
+      "actual": 7190470320,
+      "expected": 7190470320
+    },
+    {
+      "check": "category/Office Supplies baseline sales",
+      "passed": true,
+      "actual": 1459424160,
+      "expected": 1459424160
+    },
+    {
+      "check": "category/Office Supplies current sales",
+      "passed": true,
+      "actual": 2156602330,
+      "expected": 2156602330
+    },
+    {
+      "check": "category/Technology baseline sales",
+      "passed": true,
+      "actual": 2040414180,
+      "expected": 2040414180
+    },
+    {
+      "check": "category/Technology current sales",
+      "passed": true,
+      "actual": 2497459010,
+      "expected": 2497459010
+    },
+    {
+      "check": "category/Furniture baseline sales",
+      "passed": true,
+      "actual": 1622227210,
+      "expected": 1622227210
+    },
+    {
+      "check": "category/Furniture current sales",
+      "passed": true,
+      "actual": 1839798024,
+      "expected": 1839798024
+    },
+    {
+      "check": "category sales reconcile",
+      "passed": true,
+      "actual": 22972008603,
+      "expected": 22972008603
+    },
+    {
+      "check": "region/West all-history sales",
+      "passed": true,
+      "actual": 7254578245,
+      "expected": 7254578245
+    },
+    {
+      "check": "region/East all-history sales",
+      "passed": true,
+      "actual": 6787812400,
+      "expected": 6787812400
+    },
+    {
+      "check": "region/Central all-history sales",
+      "passed": true,
+      "actual": 5012398908,
+      "expected": 5012398908
+    },
+    {
+      "check": "region/South all-history sales",
+      "passed": true,
+      "actual": 3917219050,
+      "expected": 3917219050
+    },
+    {
+      "check": "region/West baseline sales",
+      "passed": true,
+      "actual": 1543586765,
+      "expected": 1543586765
+    },
+    {
+      "check": "region/West current sales",
+      "passed": true,
+      "actual": 2204762705,
+      "expected": 2204762705
+    },
+    {
+      "check": "region/East baseline sales",
+      "passed": true,
+      "actual": 1530406220,
+      "expected": 1530406220
+    },
+    {
+      "check": "region/East current sales",
+      "passed": true,
+      "actual": 1929984880,
+      "expected": 1929984880
+    },
+    {
+      "check": "region/South baseline sales",
+      "passed": true,
+      "actual": 827132015,
+      "expected": 827132015
+    },
+    {
+      "check": "region/South current sales",
+      "passed": true,
+      "actual": 1076961205,
+      "expected": 1076961205
+    },
+    {
+      "check": "region/Central baseline sales",
+      "passed": true,
+      "actual": 1220940550,
+      "expected": 1220940550
+    },
+    {
+      "check": "region/Central current sales",
+      "passed": true,
+      "actual": 1282150574,
+      "expected": 1282150574
+    },
+    {
+      "check": "region sales reconcile",
+      "passed": true,
+      "actual": 22972008603,
+      "expected": 22972008603
+    },
+    {
+      "check": "segment/Consumer all-history sales",
+      "passed": true,
+      "actual": 11614013450,
+      "expected": 11614013450
+    },
+    {
+      "check": "segment/Corporate all-history sales",
+      "passed": true,
+      "actual": 7061463668,
+      "expected": 7061463668
+    },
+    {
+      "check": "segment/Home Office all-history sales",
+      "passed": true,
+      "actual": 4296531485,
+      "expected": 4296531485
+    },
+    {
+      "check": "segment/Home Office baseline sales",
+      "passed": true,
+      "actual": 931021090,
+      "expected": 931021090
+    },
+    {
+      "check": "segment/Home Office current sales",
+      "passed": true,
+      "actual": 1463902999,
+      "expected": 1463902999
+    },
+    {
+      "check": "segment/Corporate baseline sales",
+      "passed": true,
+      "actual": 1715355358,
+      "expected": 1715355358
+    },
+    {
+      "check": "segment/Corporate current sales",
+      "passed": true,
+      "actual": 2213233924,
+      "expected": 2213233924
+    },
+    {
+      "check": "segment/Consumer baseline sales",
+      "passed": true,
+      "actual": 2475689102,
+      "expected": 2475689102
+    },
+    {
+      "check": "segment/Consumer current sales",
+      "passed": true,
+      "actual": 2816722441,
+      "expected": 2816722441
+    },
+    {
+      "check": "segment sales reconcile",
+      "passed": true,
+      "actual": 22972008603,
+      "expected": 22972008603
+    },
+    {
+      "check": "sub_category/Phones all-history sales",
+      "passed": true,
+      "actual": 3300070540,
+      "expected": 3300070540
+    },
+    {
+      "check": "sub_category/Chairs all-history sales",
+      "passed": true,
+      "actual": 3284491030,
+      "expected": 3284491030
+    },
+    {
+      "check": "sub_category/Storage all-history sales",
+      "passed": true,
+      "actual": 2238436080,
+      "expected": 2238436080
+    },
+    {
+      "check": "sub_category/Tables all-history sales",
+      "passed": true,
+      "actual": 2069655320,
+      "expected": 2069655320
+    },
+    {
+      "check": "sub_category/Binders all-history sales",
+      "passed": true,
+      "actual": 2034127330,
+      "expected": 2034127330
+    },
+    {
+      "check": "sub_category/Machines all-history sales",
+      "passed": true,
+      "actual": 1892386310,
+      "expected": 1892386310
+    },
+    {
+      "check": "sub_category/Accessories all-history sales",
+      "passed": true,
+      "actual": 1673803180,
+      "expected": 1673803180
+    },
+    {
+      "check": "sub_category/Copiers all-history sales",
+      "passed": true,
+      "actual": 1495280300,
+      "expected": 1495280300
+    },
+    {
+      "check": "sub_category/Bookcases all-history sales",
+      "passed": true,
+      "actual": 1148799963,
+      "expected": 1148799963
+    },
+    {
+      "check": "sub_category/Appliances all-history sales",
+      "passed": true,
+      "actual": 1075321610,
+      "expected": 1075321610
+    },
+    {
+      "check": "sub_category/Furnishings all-history sales",
+      "passed": true,
+      "actual": 917051640,
+      "expected": 917051640
+    },
+    {
+      "check": "sub_category/Paper all-history sales",
+      "passed": true,
+      "actual": 784792060,
+      "expected": 784792060
+    },
+    {
+      "check": "sub_category/Supplies all-history sales",
+      "passed": true,
+      "actual": 466735380,
+      "expected": 466735380
+    },
+    {
+      "check": "sub_category/Art all-history sales",
+      "passed": true,
+      "actual": 271187920,
+      "expected": 271187920
+    },
+    {
+      "check": "sub_category/Envelopes all-history sales",
+      "passed": true,
+      "actual": 164764020,
+      "expected": 164764020
+    },
+    {
+      "check": "sub_category/Labels all-history sales",
+      "passed": true,
+      "actual": 124863120,
+      "expected": 124863120
+    },
+    {
+      "check": "sub_category/Fasteners all-history sales",
+      "passed": true,
+      "actual": 30242800,
+      "expected": 30242800
+    },
+    {
+      "check": "sub_category/Binders baseline sales",
+      "passed": true,
+      "actual": 324580780,
+      "expected": 324580780
+    },
+    {
+      "check": "sub_category/Binders current sales",
+      "passed": true,
+      "actual": 672519430,
+      "expected": 672519430
+    },
+    {
+      "check": "sub_category/Phones baseline sales",
+      "passed": true,
+      "actual": 651532120,
+      "expected": 651532120
+    },
+    {
+      "check": "sub_category/Phones current sales",
+      "passed": true,
+      "actual": 962734600,
+      "expected": 962734600
+    },
+    {
+      "check": "sub_category/Accessories baseline sales",
+      "passed": true,
+      "actual": 361433840,
+      "expected": 361433840
+    },
+    {
+      "check": "sub_category/Accessories current sales",
+      "passed": true,
+      "actual": 549572360,
+      "expected": 549572360
+    },
+    {
+      "check": "sub_category/Appliances baseline sales",
+      "passed": true,
+      "actual": 212982640,
+      "expected": 212982640
+    },
+    {
+      "check": "sub_category/Appliances current sales",
+      "passed": true,
+      "actual": 364101040,
+      "expected": 364101040
+    },
+    {
+      "check": "sub_category/Chairs baseline sales",
+      "passed": true,
+      "actual": 689680130,
+      "expected": 689680130
+    },
+    {
+      "check": "sub_category/Chairs current sales",
+      "passed": true,
+      "actual": 805878950,
+      "expected": 805878950
+    },
+    {
+      "check": "sub_category/Storage baseline sales",
+      "passed": true,
+      "actual": 481980820,
+      "expected": 481980820
+    },
+    {
+      "check": "sub_category/Storage current sales",
+      "passed": true,
+      "actual": 594765400,
+      "expected": 594765400
+    },
+    {
+      "check": "sub_category/Copiers baseline sales",
+      "passed": true,
+      "actual": 471194660,
+      "expected": 471194660
+    },
+    {
+      "check": "sub_category/Copiers current sales",
+      "passed": true,
+      "actual": 562195000,
+      "expected": 562195000
+    },
+    {
+      "check": "sub_category/Tables baseline sales",
+      "passed": true,
+      "actual": 462703415,
+      "expected": 462703415
+    },
+    {
+      "check": "sub_category/Tables current sales",
+      "passed": true,
+      "actual": 521682995,
+      "expected": 521682995
+    },
+    {
+      "check": "sub_category/Paper baseline sales",
+      "passed": true,
+      "actual": 183350840,
+      "expected": 183350840
+    },
+    {
+      "check": "sub_category/Paper current sales",
+      "passed": true,
+      "actual": 238040080,
+      "expected": 238040080
+    },
+    {
+      "check": "sub_category/Furnishings baseline sales",
+      "passed": true,
+      "actual": 223256020,
+      "expected": 223256020
+    },
+    {
+      "check": "sub_category/Furnishings current sales",
+      "passed": true,
+      "actual": 248534260,
+      "expected": 248534260
+    },
+    {
+      "check": "sub_category/Art baseline sales",
+      "passed": true,
+      "actual": 55646260,
+      "expected": 55646260
+    },
+    {
+      "check": "sub_category/Art current sales",
+      "passed": true,
+      "actual": 80007900,
+      "expected": 80007900
+    },
+    {
+      "check": "sub_category/Bookcases baseline sales",
+      "passed": true,
+      "actual": 246587645,
+      "expected": 246587645
+    },
+    {
+      "check": "sub_category/Bookcases current sales",
+      "passed": true,
+      "actual": 263701819,
+      "expected": 263701819
+    },
+    {
+      "check": "sub_category/Labels baseline sales",
+      "passed": true,
+      "actual": 25874480,
+      "expected": 25874480
+    },
+    {
+      "check": "sub_category/Labels current sales",
+      "passed": true,
+      "actual": 35825000,
+      "expected": 35825000
+    },
+    {
+      "check": "sub_category/Supplies baseline sales",
+      "passed": true,
+      "actual": 125670560,
+      "expected": 125670560
+    },
+    {
+      "check": "sub_category/Supplies current sales",
+      "passed": true,
+      "actual": 134830720,
+      "expected": 134830720
+    },
+    {
+      "check": "sub_category/Fasteners baseline sales",
+      "passed": true,
+      "actual": 8638200,
+      "expected": 8638200
+    },
+    {
+      "check": "sub_category/Fasteners current sales",
+      "passed": true,
+      "actual": 6875620,
+      "expected": 6875620
+    },
+    {
+      "check": "sub_category/Envelopes baseline sales",
+      "passed": true,
+      "actual": 40699580,
+      "expected": 40699580
+    },
+    {
+      "check": "sub_category/Envelopes current sales",
+      "passed": true,
+      "actual": 29637140,
+      "expected": 29637140
+    },
+    {
+      "check": "sub_category/Machines baseline sales",
+      "passed": true,
+      "actual": 556253560,
+      "expected": 556253560
+    },
+    {
+      "check": "sub_category/Machines current sales",
+      "passed": true,
+      "actual": 422957050,
+      "expected": 422957050
+    },
+    {
+      "check": "sub_category sales reconcile",
+      "passed": true,
+      "actual": 22972008603,
+      "expected": 22972008603
+    },
+    {
+      "check": "baseline sales",
+      "passed": true,
+      "actual": 5122065550,
+      "expected": 5122065550
+    },
+    {
+      "check": "baseline profit",
+      "passed": true,
+      "actual": 639098650,
+      "expected": 639098650
+    },
+    {
+      "check": "baseline orders",
+      "passed": true,
+      "actual": 1139,
+      "expected": 1139
+    },
+    {
+      "check": "baseline customers",
+      "passed": true,
+      "actual": 600,
+      "expected": 600
+    },
+    {
+      "check": "baseline quantity",
+      "passed": true,
+      "actual": 8423,
+      "expected": 8423
+    },
+    {
+      "check": "baseline top-five concentration",
+      "passed": true,
+      "actual": 509418120,
+      "expected": 509418120
+    },
+    {
+      "check": "current sales",
+      "passed": true,
+      "actual": 6493859364,
+      "expected": 6493859364
+    },
+    {
+      "check": "current profit",
+      "passed": true,
+      "actual": 849559228,
+      "expected": 849559228
+    },
+    {
+      "check": "current orders",
+      "passed": true,
+      "actual": 1463,
+      "expected": 1463
+    },
+    {
+      "check": "current customers",
+      "passed": true,
+      "actual": 660,
+      "expected": 660
+    },
+    {
+      "check": "current quantity",
+      "passed": true,
+      "actual": 10753,
+      "expected": 10753
+    },
+    {
+      "check": "current top-five concentration",
+      "passed": true,
+      "actual": 537962460,
+      "expected": 537962460
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Power BI Desktop caches and machine-local settings
+**/.pbi/
+
+# SQLite transient files
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+# Local input and generated artifacts that can contain source identifiers
+/Datasets/*.csv
+/data/*.sqlite
+/docs/phase_01/profile.json
+/docs/phase_02/validation.json
+/docs/phase_04/results.json
+/docs/phase_04/validation.json
+/docs/phase_05/results.json
+/docs/phase_05/validation.json
+/docs/phase_06/*.pbip
+/docs/phase_06/*.Report/
+/docs/phase_06/*.SemanticModel/
