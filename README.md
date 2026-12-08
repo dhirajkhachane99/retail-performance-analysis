@@ -2,6 +2,8 @@
 
 A portfolio project using the supplied Sample Superstore CSV to support retail decisions about sales, repeat purchasing, and profitability.
 
+[View the three Power BI report pages](#power-bi-screenshots)
+
 ## Project progress
 
 | Phase | Work | Status |
@@ -82,6 +84,22 @@ All-history recorded profit is 286,397.02 with a 12.47% margin. Furniture has a 
 The project contains three pages covering Sales Overview, Customer Retention, and Profitability. Keep the project file and the adjacent Report and SemanticModel folders together. Open the generated `docs/phase_06/Retail Performance.pbip` in Power BI Desktop and select **Refresh** to populate the model if it opens without data. On older builds, enable **Store reports using enhanced metadata format** under **Options → Preview features** and restart Desktop.
 
 The Power BI notebook regenerates the report and model from the validated SQLite views. It reconciles the embedded inputs and measure arithmetic against the saved SQL outputs. All 4,366 comparisons passed on the saved project. All three pages rendered in Power BI Desktop August 2024 (2.132.1053.0) while signed out. DAX Query View also returned 12 of 12 passing checks against Phase 3–5 SQL baselines. The saved local project includes the refreshed model cache.
+
+### Power BI screenshots
+
+These screenshots show the updated local Power BI report. Its dropdowns filter Sales by year or region, Profitability by category or region, and Customer Retention by segment or first purchase month. The retention segment filter applies to the 90-day metrics. The first purchase month filter applies to the cohort matrix.
+
+**Sales Overview** shows recorded sales, order count, average order value, and comparable-period sales growth.
+
+![Power BI Sales Overview with sales KPIs, monthly trends, and category and region comparisons](docs/phase_06/screenshots/sales-overview.png)
+
+**Customer Retention** shows the 90-day repeat purchase rate, segment comparisons, and the monthly cohort matrix.
+
+![Power BI Customer Retention with the 90-day repeat purchase rate and cohort matrix](docs/phase_06/screenshots/customer-retention.png)
+
+**Profitability** shows recorded profit, weighted margins, and performance by subcategory and discount band.
+
+![Power BI Profitability with profit and margin KPIs and product and discount comparisons](docs/phase_06/screenshots/profitability.png)
 
 ## Phase 7 deliverables
 
