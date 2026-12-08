@@ -24,3 +24,7 @@ __pycache__/
 /docs/phase_06/*.pbip
 /docs/phase_06/*.Report/
 /docs/phase_06/*.SemanticModel/
+
+# Personal preparation notes
+/docs/interview_preparation.md
+/docs/phase_07/portfolio_walkthrough.md

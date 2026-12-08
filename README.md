@@ -12,7 +12,7 @@ A portfolio project using the supplied Sample Superstore CSV to support retail d
 | 4 | Customer retention analysis | Complete |
 | 5 | Profitability analysis | Complete |
 | 6 | Power BI dashboard and validation | Complete |
-| 7 | Findings, recommendations, and portfolio presentation | Complete |
+| 7 | Findings and recommendations | Complete |
 
 ## Reproduce in Jupyter
 
@@ -42,7 +42,6 @@ The analytical unit is a recorded order line identified by Row ID. There are 2,4
 - [Step-by-step SQL walkthrough](docs/phase_02/walkthrough.md)
 - [Data preparation notebook](notebooks/01_data_preparation.ipynb)
 - [Schema](sql/01_schema.sql), [models](sql/02_models.sql), and [inspection queries](sql/03_validation.sql)
-- [Interview preparation for completed work](docs/interview_preparation.md)
 
 The preparation notebook builds `data/retail_analysis.sqlite` and records the detailed checks locally in `docs/phase_02/validation.json`. All 23 validation checks passed. Monetary values use integer scale 10,000. Consult the walkthrough before querying those fields.
 
@@ -79,7 +78,6 @@ All-history recorded profit is 286,397.02 with a 12.47% margin. Furniture has a 
 
 - [Power BI build and reconciliation notebook](notebooks/03_power_bi.ipynb)
 - [SQL reconciliation receipt](docs/phase_06/validation.json)
-- [Interview preparation](docs/interview_preparation.md#phase-6-power-bi)
 
 The project contains three pages covering Sales Overview, Customer Retention, and Profitability. Keep the project file and the adjacent Report and SemanticModel folders together. Open the generated `docs/phase_06/Retail Performance.pbip` in Power BI Desktop and select **Refresh** to populate the model if it opens without data. On older builds, enable **Store reports using enhanced metadata format** under **Options → Preview features** and restart Desktop.
 
@@ -88,7 +86,6 @@ The Power BI notebook regenerates the report and model from the validated SQLite
 ## Phase 7 deliverables
 
 - [One-page executive summary](docs/phase_07/executive_summary.md) with recommended actions, owners, and follow-up KPIs.
-- [Three-minute portfolio walkthrough](docs/phase_07/portfolio_walkthrough.md) with Power BI demo cues and evidence links.
 
 ## Working tools
 
